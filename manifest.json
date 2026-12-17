@@ -1,0 +1,27 @@
+{
+  "name": "ジシュウワリ｜自習監督の割り当て",
+  "short_name": "ジシュウワリ",
+  "description": "出張・休みの先生を選ぶだけで、その授業の自習監督を空き時間の先生に自動で公平に割り当て。回数・1日の上限・同じ教科・そのクラスの担当を考慮。割当表と先生へのお知らせを印刷。",
+  "id": "/jishu-wari/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#64748b",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
